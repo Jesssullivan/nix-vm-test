@@ -1,22 +1,22 @@
 {
   "aarch64-linux": {
     "12": {
-      "hash": "17kn8gg4bh4gm704q78bayllpazmfgzyj4060b0y2rhm47rhkn9r",
-      "name": "https://cloud.debian.org/images/cloud/bookworm/20260313-2415/debian-12-generic-arm64-20260313-2415.qcow2"
+      "hash": "1ncbg7nmvhk14hyvdfz0gk8zl58hzb66zbdwf5m2xvrfnv9nndsz",
+      "name": "https://cloud.debian.org/images/cloud/bookworm/20261130-2678/debian-12-generic-arm64-20261130-2678.qcow2"
     },
     "13": {
-      "hash": "1pym0n62qmxx15krxyv1dsrb79lr61j6ljmdngnziam1l7hm8arh",
-      "name": "https://cloud.debian.org/images/cloud/trixie/daily/20260315-2417/debian-13-generic-arm64-daily-20260315-2417.qcow2"
+      "hash": "0lp2vq0cpicj4jkwmc50409hnsi08viqvr05cv4zykzplsmihnnq",
+      "name": "https://cloud.debian.org/images/cloud/trixie/daily/20261206-2684/debian-13-generic-arm64-daily-20261206-2684.qcow2"
     }
   },
   "x86_64-linux": {
     "12": {
-      "hash": "0hgkzza2nmxxa3cmjpz83ywdfwy4xyfjcz3h43lz3n94ac7gmjam",
-      "name": "https://cloud.debian.org/images/cloud/bookworm/20260313-2415/debian-12-generic-amd64-20260313-2415.qcow2"
+      "hash": "1kh732wmfyf80pfqhwypq3qlj9rxdrgdpdglbj43i40d9bzjzs8n",
+      "name": "https://cloud.debian.org/images/cloud/bookworm/20261130-2678/debian-12-generic-amd64-20261130-2678.qcow2"
     },
     "13": {
-      "hash": "1djniy93bczp7b78h9fv71w89dpn0f931zpif648n7131anvci7h",
-      "name": "https://cloud.debian.org/images/cloud/trixie/daily/20260315-2417/debian-13-generic-amd64-daily-20260315-2417.qcow2"
+      "hash": "1ij10vgl5d1b3ibcbcyx5c28j8i86g55n2r5knv6z56yqp9f9b9k",
+      "name": "https://cloud.debian.org/images/cloud/trixie/daily/20261206-2684/debian-13-generic-amd64-daily-20261206-2684.qcow2"
     }
   }
 }
